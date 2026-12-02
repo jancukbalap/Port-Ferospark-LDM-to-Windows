@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Wheels / pip packages
+*.whl
+pip-packages/
+
+# Flatpak build artifacts
+.flatpak-builder/
+build-dir/
+build-dir-test/
+.flathub-work/
+
+# Backups / scratch
+*.bak
+*.bak_*
+*~
+TXT.txt
+Image backup/
+Debug/
+Visual polish/
+.superpowers/
+/popup.html
+downloader v*.py
+downloader v*.txt
+download_manager v*.py
+firefox-extension/*may*2026*.js
+firefox-extension/*May*2026*.js
+firefox-extension/working background*.txt
+chrome-extension/chrome-extension.zip
+
+# Firefox extension build output
+firefox-extension/web-ext-artifacts/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Local flatpak test manifest
+*.local.json
+
+# AMO build artifact
+firefox-extension/.amo-upload-uuid
+
+# Internal planning/design notes (not for publication)
+docs/superpowers/
+
+# Native package build outputs
+dist/
+build/
+
+# Local design scratch (mockups, icon/screenshot backups)
+assets/app_icon_options/[1-6]_*.svg
+assets/file_icons/
+assets/glyph_options/
+assets/icon_backup_*/
+assets/screenshot_backup_*/

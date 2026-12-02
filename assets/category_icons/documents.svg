@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs><linearGradient id="pp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#e3e8ef" stop-opacity="1"/></linearGradient><linearGradient id="fold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef2f6" stop-opacity="1"/><stop offset="1" stop-color="#b3bdcb" stop-opacity="1"/></linearGradient><linearGradient id="hd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7db7fb" stop-opacity="1"/><stop offset="1" stop-color="#2563eb" stop-opacity="1"/></linearGradient></defs>
+<path d="M17 9 h34 l18 18 v52 h-52 z" fill="#0f172a" fill-opacity="0.18"/>
+<path d="M14 4 h34 l18 18 v54 h-52 z" fill="url(#pp)" stroke="#9aa5b5" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M14 4 h34 v18 h18 v8 h-52 z" fill="url(#hd)"/>
+<path d="M48 4 v18 h18 z" fill="#dbe7fb" stroke="#9aa5b5" stroke-width="2" stroke-linejoin="round"/>
+<path d="M22 42.5 h36 M22 53.5 h36 M22 64.5 h24" stroke="#8b97a8" stroke-width="4" stroke-linecap="round"/>
+</svg>
