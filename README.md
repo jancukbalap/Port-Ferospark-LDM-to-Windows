@@ -1,3 +1,6 @@
+It doesn't change or add anything from the original source.
+It's just ported to the Windows system.
+
 # Ferospark LDM
 
 A download manager for Linux, macOS, and Windows. It takes over your Firefox downloads, grabs videos from most sites, downloads from YouTube, and sorts everything into folders for you.
